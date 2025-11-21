@@ -1,0 +1,6 @@
+@Books_Management_API_For_React_HostAddress = http://localhost:5041
+
+GET {{Books_Management_API_For_React_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
